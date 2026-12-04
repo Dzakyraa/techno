@@ -1006,13 +1006,10 @@
 }
 
 .labloan-aja-landing .penutup {
-  width: 100%;
+  width: 1440px;
   height: 95px;
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0 88px;
-  gap: 20px;
+  gap: 885px;
 }
 
 .labloan-aja-landing .identitas-labloan-2 {
@@ -1045,5 +1042,5 @@
 }
 
 .labloan-aja-landing .sorotan-alat {
-  margin-left: 85px;
+  margin-left: 80px;
 }
